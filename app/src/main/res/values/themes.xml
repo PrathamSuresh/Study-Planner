@@ -1,0 +1,69 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Light theme. Colours come from values/colors.xml (light) or values-night/colors.xml (dark) -->
+    <style name="Base.Theme.BATCH_18_CIE" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="colorOnPrimaryContainer">@color/text_dark</item>
+        <item name="colorSecondaryContainer">@color/primary_light</item>
+        <item name="colorOnSecondaryContainer">@color/text_dark</item>
+        <item name="colorAccent">@color/primary</item>
+        <item name="colorSurface">@color/card</item>
+        <item name="colorSurfaceContainer">@color/card</item>
+        <item name="colorOnSurface">@color/text_dark</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <!-- Nicer popup + overflow menus -->
+        <item name="popupMenuStyle">@style/AppPopupMenu</item>
+        <item name="android:popupMenuStyle">@style/AppPopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/AppOverflowMenu</item>
+        <item name="textAppearanceLargePopupMenu">@style/AppPopupText</item>
+        <item name="textAppearanceSmallPopupMenu">@style/AppPopupText</item>
+        <!-- Smooth fade when moving between screens -->
+        <item name="android:windowAnimationStyle">@style/FadeAnimation</item>
+    </style>
+
+    <style name="Theme.BATCH_18_CIE" parent="Base.Theme.BATCH_18_CIE" />
+
+    <style name="FadeAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@android:anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@android:anim/fade_out</item>
+    </style>
+
+    <!-- Poppins Bold for the "Study Planner" toolbar title -->
+    <style name="ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/poppins_bold</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+    </style>
+
+    <!-- Rounded card-coloured menu with a shadow -->
+    <style name="AppPopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_popup</item>
+        <item name="android:popupElevation">12dp</item>
+    </style>
+
+    <style name="AppOverflowMenu" parent="Widget.Material3.PopupMenu.Overflow">
+        <item name="android:popupBackground">@drawable/bg_popup</item>
+        <item name="android:popupElevation">12dp</item>
+    </style>
+
+    <style name="AppPopupText" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Used by the toolbar's overflow (three dots) menu -->
+    <style name="AppPopupOverlay" parent="ThemeOverlay.Material3">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorControlActivated">@color/primary</item>
+        <item name="colorSurface">@color/card</item>
+        <item name="colorSurfaceContainer">@color/card</item>
+        <item name="colorOnSurface">@color/text_dark</item>
+        <item name="android:textColorPrimary">@color/text_dark</item>
+        <item name="popupMenuStyle">@style/AppPopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/AppOverflowMenu</item>
+        <item name="textAppearanceLargePopupMenu">@style/AppPopupText</item>
+        <item name="textAppearanceSmallPopupMenu">@style/AppPopupText</item>
+    </style>
+</resources>

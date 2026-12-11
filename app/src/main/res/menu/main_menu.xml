@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/itemDarkMode"
+        android:title="Dark mode"
+        app:actionLayout="@layout/menu_switch"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/itemShare"
+        android:icon="@drawable/ic_share"
+        android:title="Share Plan"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/itemToday"
+        android:title="Go to Today" />
+
+    <!-- Radio-button style: only one sort can be chosen -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/itemSortPriority"
+            android:title="Sort by Priority" />
+        <item
+            android:id="@+id/itemSortTime"
+            android:title="Sort by Time" />
+    </group>
+
+    <item
+        android:id="@+id/itemChangeName"
+        android:title="Change Name" />
+</menu>
