@@ -60,5 +60,5 @@ Requirements: Android Studio with AGP 9.4.1 support, Gradle 9.6.0, compile SDK 3
 ## Team
 
 - Pratham S
-- Muhammed Vaseem Pallickal
+- Muhammed Vaseem Pallikal
 - Shashank Meti
